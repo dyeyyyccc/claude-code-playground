@@ -18,7 +18,7 @@ export function SiteHeader() {
           {!isStudyOnly() && <SetupPill />}
           <AccountMenu />
           <a
-            href="https://github.com/JohnCarl-30/claude-code-playground"
+            href="https://github.com/dyeyyyccc/claude-code-playground"
             target="_blank"
             rel="noreferrer"
             className="hidden h-8 items-center rounded-lg px-2 text-muted hover:bg-surface-2 hover:text-ink sm:flex"

@@ -1,6 +1,6 @@
 # CCDV-F Study Lab
 
-[![CI](https://github.com/JohnCarl-30/claude-code-playground/actions/workflows/ci.yml/badge.svg)](https://github.com/JohnCarl-30/claude-code-playground/actions/workflows/ci.yml)
+[![CI](https://github.com/dyeyyyccc/claude-code-playground/actions/workflows/ci.yml/badge.svg)](https://github.com/dyeyyyccc/claude-code-playground/actions/workflows/ci.yml)
 
 A local playground for building with **Claude Code**, the **Claude Agent SDK**, the **Claude API** and **MCP**.
 Build a real REST API, MCP server or agent with Claude, then run and test it right there. Or experiment with tools, permissions and MCP servers and watch every tool call, permission prompt and message as it happens.
@@ -44,7 +44,7 @@ The API key is only used when you opt in with `PLAYGROUND_AUTH=api-key`: by defa
 ## Start the playground
 
 ```bash
-git clone https://github.com/JohnCarl-30/claude-code-playground.git
+git clone https://github.com/dyeyyyccc/claude-code-playground.git
 cd claude-code-playground
 npm install
 npm run dev
