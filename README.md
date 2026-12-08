@@ -2,8 +2,17 @@
 
 [![CI](https://github.com/dyeyyyccc/claude-code-playground/actions/workflows/ci.yml/badge.svg)](https://github.com/dyeyyyccc/claude-code-playground/actions/workflows/ci.yml)
 
-A local playground for building with **Claude Code**, the **Claude Agent SDK**, the **Claude API** and **MCP**.
-Build a real REST API, MCP server or agent with Claude, then run and test it right there. Or experiment with tools, permissions and MCP servers and watch every tool call, permission prompt and message as it happens.
+**Learn Claude Code, the Agent SDK, the Claude API and MCP by running real examples.**
+
+CCDV-F Study Lab is for developers who learn Claude by building with it. It is also for anyone preparing for the **Claude Certified Developer – Foundations (CCDV-F)** exam. You build a REST API, an MCP server, or an agent with Claude. You run and test it in the same window. It runs on your own Claude login, so you need no API key.
+
+![The CCDV-F Study Lab practice test: question 1 of 53 with four answers, a timer, and the question grid](docs/screenshots/practice-test.png)
+
+**Try it now:** the certification track is a free website. It needs no sign-in and no key: https://dyeyyyccc.github.io/claude-code-playground/
+
+**Run the full playground:** see the [Quickstart](#quickstart).
+
+## Features
 
 - **No API key needed.** It uses your own Claude login, the same one Claude Code uses. No subscription? Use an API key, a cloud provider, or practice mode (see below).
 - **Build real projects.** Start from a REST API, MCP server or Agent SDK starter; Claude writes the code, and you start the server, send requests, plug in your MCP server or run your agent.
@@ -18,7 +27,7 @@ Build a real REST API, MCP server or agent with Claude, then run and test it rig
 - **See the code.** The Code tab shows the Agent SDK call that matches your current settings.
 - **Runs on your computer.** Works on macOS, Linux and Windows.
 
-**Just studying for the exam?** The certification track is also a free website: **[https://johncarl-30.github.io/claude-code-playground/](https://johncarl-30.github.io/claude-code-playground/)**. It has the knowledge checks, practice tests (mock exam and custom tests), mistakes deck and study plan, with no sign-in and no key. Your progress stays in your browser.
+**Just studying for the exam?** Use the free website: **[https://dyeyyyccc.github.io/claude-code-playground/](https://dyeyyyccc.github.io/claude-code-playground/)**. It has the knowledge checks, practice tests (mock exam and custom tests), mistakes deck and study plan, with no sign-in and no key. Your progress stays in your browser.
 
 Curious how it works under the hood? Read **[How the playground works](docs/HOW-IT-WORKS.md)**.
 
@@ -35,13 +44,13 @@ You need **Node.js 20.9 or newer** ([download](https://nodejs.org)); check with 
 | **Cloud provider** | Your company uses Amazon Bedrock, Google Vertex AI or Microsoft Foundry | Set Claude Code's provider variables in `.env.local` (for example `CLAUDE_CODE_USE_BEDROCK=1` plus your AWS region and credentials; see Claude Code's docs for each provider) | Billed by your provider |
 | **Practice mode** | No Claude access at all | Nothing: it's what you get when Claude isn't connected | Free |
 
-**Sharing the app with other people?** The Claude login is for your own use. Anthropic doesn't allow apps built on the Agent SDK to offer claude.ai login to other people without its approval ([Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview)), so others should use their own API key, a cloud provider or practice mode, or just the [study site](https://johncarl-30.github.io/claude-code-playground/).
+**Sharing the app with other people?** The Claude login is for your own use. Anthropic doesn't allow apps built on the Agent SDK to offer claude.ai login to other people without its approval ([Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview)), so others should use their own API key, a cloud provider or practice mode, or just the [study site](https://dyeyyyccc.github.io/claude-code-playground/).
 
 In **practice mode** you can still write and run code in the Workspace (Files, Run & test, the request tester, Changes), edit Claude Code config, and use **Check my work** on challenges. Running prompts is switched off until Claude is connected. After setting something up, click **I've set it up: check again**.
 
 The API key is only used when you opt in with `PLAYGROUND_AUTH=api-key`: by default a key in your environment is ignored, so it's never billed by accident. With a wrong key, the playground tells you right away (it checks the key with a free call) instead of letting Claude Code retry for minutes.
 
-## Start the playground
+## Quickstart
 
 ```bash
 git clone https://github.com/dyeyyyccc/claude-code-playground.git
@@ -211,3 +220,7 @@ Start with [docs/HOW-IT-WORKS.md](docs/HOW-IT-WORKS.md) for the architecture, re
 - `npm run test:e2e`: end-to-end tests with real Claude calls (Haiku, a few cents) against a separate, isolated server. Run it yourself before big changes.
 
 > This playground signs in with your personal Claude account, which is right for learning on your own computer. If you build an app that other people use, give that app its own API key.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
